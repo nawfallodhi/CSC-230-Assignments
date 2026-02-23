@@ -1,0 +1,81 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega2560"</DEVICE>
+ <WORKING_DIR>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m2560def.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\Debug\TESTYIPPEE.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>TESTYIPPEE.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>TESTYIPPEE.map</FILE>
+  <FILE>TESTYIPPEE.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <test_part_e><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>178</LINE></test_part_e>
+  <test_part_a><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>52</LINE></test_part_a>
+  <set_leds><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>196</LINE></set_leds>
+  <delay_long><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>455</LINE></delay_long>
+  <delay_short><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>469</LINE></delay_short>
+  <end><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>184</LINE></end>
+  <test_part_b><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>79</LINE></test_part_b>
+  <slow_leds><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>265</LINE></slow_leds>
+  <fast_leds><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>276</LINE></fast_leds>
+  <test_part_c><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>111</LINE></test_part_c>
+  <leds_with_speed><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>287</LINE></leds_with_speed>
+  <test_part_c_loop><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>123</LINE></test_part_c_loop>
+  <test_part_d><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>133</LINE></test_part_d>
+  <encode_letter><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>324</LINE></encode_letter>
+  <WORD02><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>558</LINE></WORD02>
+  <display_message><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>414</LINE></display_message>
+  <skip_led1><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>213</LINE></skip_led1>
+  <skip_led2><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>222</LINE></skip_led2>
+  <skip_led3><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>231</LINE></skip_led3>
+  <skip_led4><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>240</LINE></skip_led4>
+  <skip_led5><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>249</LINE></skip_led5>
+  <skip_led6><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>258</LINE></skip_led6>
+  <skip_to_fast><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>305</LINE></skip_to_fast>
+  <skip_to_slow><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>310</LINE></skip_to_slow>
+  <PATTERNS><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>525</LINE></PATTERNS>
+  <search_loop><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>334</LINE></search_loop>
+  <not_found><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>408</LINE></not_found>
+  <found_letter><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>346</LINE></found_letter>
+  <led1_off><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>352</LINE></led1_off>
+  <led2_off><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>359</LINE></led2_off>
+  <led3_off><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>366</LINE></led3_off>
+  <led4_off><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>373</LINE></led4_off>
+  <led5_off><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>380</LINE></led5_off>
+  <led6_off><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>387</LINE></led6_off>
+  <fast_speed><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>402</LINE></fast_speed>
+  <speed_done><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>406</LINE></speed_done>
+  <next_char><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>418</LINE></next_char>
+  <done><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>439</LINE></done>
+  <delay_long_loop><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>459</LINE></delay_long_loop>
+  <delay><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>484</LINE></delay>
+  <delay_short_loop><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>473</LINE></delay_short_loop>
+  <delay_busywait><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>495</LINE></delay_busywait>
+  <delay_busywait_loop1><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>501</LINE></delay_busywait_loop1>
+  <delay_busywait_exit><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>516</LINE></delay_busywait_exit>
+  <delay_busywait_loop2><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>506</LINE></delay_busywait_loop2>
+  <delay_busywait_loop3><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>511</LINE></delay_busywait_loop3>
+  <WORD00><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>556</LINE></WORD00>
+  <WORD01><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>557</LINE></WORD01>
+  <WORD03><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>559</LINE></WORD03>
+  <WORD04><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>560</LINE></WORD04>
+  <WORD05><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>561</LINE></WORD05>
+  <WORD06><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>562</LINE></WORD06>
+  <WORD07><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>563</LINE></WORD07>
+  <WORD08><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>564</LINE></WORD08>
+  <WORD09><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 2\TESTYIPPEE\TESTYIPPEE\a2-signalling.asm</FILE><LINE>565</LINE></WORD09>
+ </LABELS>
+</ASSEMBLER_INFO>

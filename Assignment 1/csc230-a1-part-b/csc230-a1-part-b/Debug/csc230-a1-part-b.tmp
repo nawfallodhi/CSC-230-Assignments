@@ -1,0 +1,30 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega2560"</DEVICE>
+ <WORKING_DIR>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 1\csc230-a1-part-b\csc230-a1-part-b\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.6.364\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 1\csc230-a1-part-b\csc230-a1-part-b\reset-rightmost.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.6.364\avrasm\inc\m2560def.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 1\csc230-a1-part-b\csc230-a1-part-b\Debug\csc230-a1-part-b.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>csc230-a1-part-b.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>csc230-a1-part-b.map</FILE>
+  <FILE>csc230-a1-part-b.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <case1><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 1\csc230-a1-part-b\csc230-a1-part-b\reset-rightmost.asm</FILE><LINE>70</LINE></case1>
+  <case2><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 1\csc230-a1-part-b\csc230-a1-part-b\reset-rightmost.asm</FILE><LINE>74</LINE></case2>
+  <done><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 1\csc230-a1-part-b\csc230-a1-part-b\reset-rightmost.asm</FILE><LINE>78</LINE></done>
+  <reset_rightmost_stop><FILE>C:\Users\Administrator\Documents\NML Files\University of Victoria\CSC 230\Assignment 1\csc230-a1-part-b\csc230-a1-part-b\reset-rightmost.asm</FILE><LINE>97</LINE></reset_rightmost_stop>
+ </LABELS>
+</ASSEMBLER_INFO>
